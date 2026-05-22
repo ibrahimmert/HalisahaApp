@@ -1,0 +1,13 @@
+{
+  "dataset": "LIAR Dataset",
+  "samples": 10164,
+  "test_samples": 2033,
+  "labels": {
+    "0": "Fake News",
+    "1": "Real News"
+  },
+  "accuracy": 0.637,
+  "precision": 0.5829,
+  "recall": 0.636,
+  "f1_score": 0.6083
+}
